@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://gooddaygym0321-sys.github.io/sitemap.xml
