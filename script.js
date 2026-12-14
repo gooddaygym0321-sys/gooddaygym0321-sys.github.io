@@ -242,6 +242,7 @@
       naverTalk.href = cfg.links.naverTalk;
       naverTalk.style.display = "inline-flex";
     }
+    setHref("stickyTalk", cfg.links.naverTalk);
 
     if (cfg.links.consultForm) {
       document.querySelectorAll("[data-consult-link]").forEach((el) => {
