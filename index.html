@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>굿데이짐 (Good Day Gym) 하남 미사 1:1 PT | 좋은 하루가 모여, 좋은 인생을 만든다</title>
-  <meta name="description" content="경기도 하남시 미사테스타 타워 1층 R118·R119호. 웨이트와 필라테스 장비를 모두 갖춘 1:1 프라이빗 PT 스튜디오 굿데이짐. 스포츠재활·체형교정·통증완화·체중감량 전문." />
+  <meta name="description" content="경기도 하남시 미사테스타 타워 1층 R118·R119호. 웨이트와 필라테스 장비를 모두 갖춘 1:1 프라이빗 PT 스튜디오 굿데이짐. 체중감량·근성장·통증완화·재활·체형교정 전문." />
   <meta property="og:type" content="website" />
   <meta property="og:title" content="굿데이짐 (Good Day Gym) — 하남 미사 1:1 웨이트 &amp; 필라테스 PT" />
   <meta property="og:description" content="좋은 하루가 모여, 좋은 인생을 만든다. 미사테스타 타워 1층, 체계적인 관리 시스템과 웨이트·필라테스 통합 1:1 트레이닝." />
@@ -12,7 +12,7 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700&family=Outfit:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Noto+Sans+KR:wght@400;500;600&family=Noto+Serif+KR:wght@400;500;600&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
@@ -20,11 +20,8 @@
   <header class="site-header">
     <div class="container header-inner">
       <a class="brand-logo" href="#hero" aria-label="굿데이짐 홈으로 이동">
-        <span class="logo-mark">GD</span>
-        <span>
-          <span class="logo-title">GOOD DAY GYM</span>
-          <span class="logo-sub">Weight × Pilates 1:1 PT</span>
-        </span>
+        <span class="logo-title">GOOD DAY GYM</span>
+        <span class="logo-sub">Weight × Pilates</span>
       </a>
 
       <nav class="desktop-nav" aria-label="주요 메뉴">
@@ -37,16 +34,16 @@
       </nav>
 
       <div class="header-actions">
-        <span class="status-pill" id="headerStatusPill">
+        <span class="status-inline" id="headerStatusPill">
           <span class="status-dot"></span>
-          <span id="headerStatusText">운영시간 확인 중</span>
+          <span id="headerStatusText">09:00 – 23:00</span>
         </span>
-        <a class="btn btn-sage btn-sm" href="#booking">체험 · 상담 신청</a>
+        <a class="btn btn-primary btn-sm" href="#booking">상담 예약</a>
         <button class="mobile-menu-btn" id="mobileMenuBtn" type="button" aria-label="메뉴 열기" aria-expanded="false">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
-            <line x1="3" y1="6" x2="21" y2="6" />
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+            <line x1="3" y1="7" x2="21" y2="7" />
             <line x1="3" y1="12" x2="21" y2="12" />
-            <line x1="3" y1="18" x2="21" y2="18" />
+            <line x1="3" y1="17" x2="21" y2="17" />
           </svg>
         </button>
       </div>
@@ -54,237 +51,177 @@
 
     <div class="mobile-drawer" id="mobileDrawer">
       <nav aria-label="모바일 메뉴">
-        <a href="#hero">브랜드 철학</a>
+        <a href="#hero">브랜드</a>
         <a href="#system">관리 시스템 · 프로그램</a>
-        <a href="#space">운동 공간 (웨이트 · 필라테스)</a>
-        <a href="#trainers">트레이너 소개</a>
+        <a href="#space">운동 공간</a>
+        <a href="#trainers">트레이너</a>
         <a href="#pricing">가격 안내</a>
         <a href="#location">운영시간 · 오시는 길</a>
       </nav>
-      <a class="btn btn-primary" href="#booking" style="width: 100%;">1회 체험 PT · 무료 상담 신청</a>
+      <a class="btn btn-primary" href="#booking" style="width: 100%;">체험 · 방문 상담 신청</a>
     </div>
   </header>
 
   <main>
-    <!-- 1. Hero (Slogan) -->
+    <!-- 1. Editorial Hero -->
     <section class="hero-section" id="hero">
-      <div class="container hero-grid">
-        <div class="reveal">
-          <div class="hero-pill">☀️ 1:1 웨이트 &amp; 필라테스 통합 PT 스튜디오</div>
-          <div class="hero-en">GOOD DAYS BUILD A GOOD LIFE</div>
-          <h1 class="hero-title">
-            <span class="accent">좋은 하루</span>가 모여,<br />좋은 인생을 만든다
-          </h1>
-          <p class="hero-desc">
-            잠깐 무리해서 끝나는 운동이 아니라, 오늘 하루의 컨디션을 바꾸는 체계적인 1:1 관리.<br />
-            굿데이짐은 <strong>웨이트와 필라테스</strong>를 모두 갖춘 프라이빗 공간에서 체중 감량, 근성장, 통증 완화, 재활, 체형 교정까지 내 몸에 꼭 맞는 건강한 루틴을 설계합니다.
-          </p>
-          <div class="hero-cta-row">
-            <a class="btn btn-primary" href="#booking">1회 체형진단 &amp; 체험 PT 신청 →</a>
-            <a class="btn btn-outline" href="#space">운동 공간 둘러보기</a>
-          </div>
-          <div class="hero-checks">
-            <span>✓ 4단계 체계적 관리 시스템</span>
-            <span>✓ 웨이트 + 필라테스 기구 완비</span>
-            <span>✓ 100% 예약제 프라이빗 공간</span>
-          </div>
-        </div>
-
-        <div class="hero-card reveal">
-          <div id="heroVisualSlot">
-            <svg viewBox="0 0 420 230" width="100%" height="auto" role="img" aria-label="햇살 가득한 굿데이짐 웨이트 및 필라테스 공간 일러스트">
-            <rect width="420" height="230" rx="16" fill="#F6F1E7" />
-            <rect x="28" y="22" width="170" height="142" rx="12" fill="#FFFDF8" stroke="#E2D9C7" stroke-width="2" />
-            <rect x="222" y="22" width="170" height="142" rx="12" fill="#FFFDF8" stroke="#E2D9C7" stroke-width="2" />
-            <polygon points="44,92 182,92 204,195 26,195" fill="#FDE7C8" opacity="0.45" />
-            <polygon points="236,92 374,92 396,195 218,195" fill="#FDE7C8" opacity="0.42" />
-            <rect x="0" y="172" width="420" height="58" fill="#EAE0CE" />
-
-            <!-- Weight Zone graphic -->
-            <g transform="translate(74, 104)">
-              <rect x="0" y="0" width="7" height="68" rx="3.5" fill="#2D5A43" />
-              <rect x="64" y="0" width="7" height="68" rx="3.5" fill="#2D5A43" />
-              <rect x="-8" y="20" width="87" height="5" rx="2.5" fill="#1F2621" />
-              <rect x="-12" y="10" width="7" height="25" rx="2" fill="#D97B43" />
-              <rect x="76" y="10" width="7" height="25" rx="2" fill="#D97B43" />
-              <text x="36" y="92" text-anchor="middle" fill="#2D5A43" font-size="11" font-weight="700" font-family="Outfit, sans-serif">WEIGHT ZONE</text>
-            </g>
-
-            <line x1="210" y1="30" x2="210" y2="180" stroke="#DDD2BE" stroke-width="1.5" stroke-dasharray="5 4" />
-
-            <!-- Pilates Zone graphic -->
-            <g transform="translate(248, 124)">
-              <rect x="0" y="24" width="118" height="12" rx="5" fill="#C99B6B" />
-              <rect x="16" y="14" width="54" height="10" rx="4" fill="#2D5A43" />
-              <rect x="10" y="36" width="7" height="14" rx="2" fill="#8C6B48" />
-              <rect x="101" y="36" width="7" height="14" rx="2" fill="#8C6B48" />
-              <path d="M104 24 L114 2" stroke="#2D5A43" stroke-width="4" stroke-linecap="round" />
-              <text x="59" y="72" text-anchor="middle" fill="#2D5A43" font-size="11" font-weight="700" font-family="Outfit, sans-serif">PILATES ZONE</text>
-            </g>
-
-            <rect x="114" y="12" width="192" height="24" rx="12" fill="#2D5A43" />
-            <text x="210" y="28" text-anchor="middle" fill="#FFFFFF" font-size="10.5" font-weight="600" font-family="Noto Sans KR, sans-serif">실제 스튜디오 대표 사진 교체 영역</text>
-          </svg>
-          </div>
-          <div class="hero-quote-box">
-            <strong>“좋은 하루가 모여, 좋은 인생을 만든다”</strong>
-            <span>오늘의 50분이 내일의 가벼운 몸과 건강한 일상이 되도록 함께합니다.</span>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 2. Systematic Management + 4 Core Programs -->
-    <section class="section white" id="system">
       <div class="container">
-        <div class="reveal">
-          <div class="section-kicker">SYSTEMATIC CARE</div>
-          <h2 class="section-title">감이 아닌 데이터로 설계하는 4단계 체계적 관리 시스템</h2>
-          <p class="section-lead">
-            매 수업의 기록과 신체 변화를 누적 관리해, 일시적인 감량이 아니라 평생 이어지는 건강한 습관을 만듭니다.
-          </p>
-        </div>
-
-        <div class="steps-grid reveal">
-          <article class="step-card">
-            <span class="step-badge">STEP 01</span>
-            <h3>정밀 체형·기능 평가</h3>
-            <p>인바디 측정, 관절 가동범위(ROM), 통증 패턴, 생활 습관을 종합 진단하여 현재 몸 상태를 정확히 파악합니다.</p>
-          </article>
-          <article class="step-card">
-            <span class="step-badge">STEP 02</span>
-            <h3>맞춤 통합 플랜 설계</h3>
-            <p>목표와 컨디션에 맞춰 웨이트와 필라테스 비중을 최적화한 개인별 커리큘럼을 수립합니다.</p>
-          </article>
-          <article class="step-card">
-            <span class="step-badge">STEP 03</span>
-            <h3>1:1 밀착 세션 &amp; 기록</h3>
-            <p>수업마다 운동 중량, 동작 정렬, 통증 반응을 기록하며 무리 없이 점진적으로 발전시킵니다.</p>
-          </article>
-          <article class="step-card">
-            <span class="step-badge">STEP 04</span>
-            <h3>리포트 &amp; 데일리 케어</h3>
-            <p>주기적 재평가 리포트와 현실적인 식단·홈 스트레칭 피드백으로 센터 밖 일상까지 케어합니다.</p>
-          </article>
-        </div>
-
-        <div class="program-header reveal">
+        <div class="hero-top reveal">
           <div>
-            <div class="section-kicker">SPECIALIZED PROGRAMS</div>
-            <h2 class="section-title" style="margin-bottom: 0;">5대 핵심 맞춤 프로그램</h2>
+            <div class="kicker">Good Days Build a Good Life</div>
+            <h1 class="hero-title">
+              <em>좋은 하루</em>가 모여,<br />좋은 인생을 만든다
+            </h1>
           </div>
-          <span style="font-size: 13.5px; color: var(--ink-muted);">목표를 선택해 세부 구성을 확인해 보세요</span>
+
+          <div class="hero-side">
+            <p class="hero-copy">
+              잠깐 무리해서 끝나는 운동이 아니라, 오늘 하루의 컨디션을 바꾸는 체계적인 1:1 관리.
+              웨이트와 필라테스를 모두 갖춘 하남 미사 프라이빗 공간에서 체중 감량, 근성장, 통증 완화, 재활, 체형 교정까지 내 몸에 가장 안전한 해답을 설계합니다.
+            </p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#booking">상담 · 체험 예약 →</a>
+              <a class="btn btn-ghost" href="#space">공간 둘러보기</a>
+            </div>
+          </div>
         </div>
 
-        <div class="program-tabs reveal" id="programTabs" role="tablist" aria-label="프로그램 선택"></div>
-
-        <div class="program-panel reveal" id="programPanel" role="tabpanel">
-          <div>
-            <span class="synergy-chip" id="progSynergy"></span>
-            <h3 id="progTitle"></h3>
-            <p id="progDesc"></p>
-            <ul class="check-list" id="progPoints"></ul>
+        <div class="hero-visual-wrap reveal">
+          <div id="heroVisualSlot">
+            <img class="hero-visual" src="images/space-weight.jpg" alt="굿데이짐 하남 미사 프라이빗 1:1 PT 스튜디오 전경" />
           </div>
-          <aside class="target-box">
-            <strong>이런 분께 추천해요</strong>
-            <ul id="progTargets"></ul>
-          </aside>
+          <div class="hero-meta-strip">
+            <span>MISATESTA TOWER 1F · R118, R119</span>
+            <span>WEIGHT × PILATES 1:1 PRIVATE STUDIO</span>
+            <span>OPEN 09:00 — 23:00</span>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- 3. Space & Equipment (Weight + Pilates) -->
+    <!-- 2. Systematic Management + 5 Core Programs -->
+    <section class="section" id="system">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <div class="kicker">01 / Systematic Care</div>
+            <h2 class="section-title">감이 아닌 데이터로 설계하는<br />4단계 체계적 관리</h2>
+          </div>
+          <p class="section-desc">
+            매 수업의 기록과 신체 변화를 누적 관리해 일시적인 효과가 아닌, 평생 이어지는 건강한 움직임과 루틴을 완성합니다.
+          </p>
+        </div>
+
+        <div class="steps-list reveal">
+          <article class="step-item">
+            <div class="step-num">01</div>
+            <h3>정밀 체형·기능 평가</h3>
+            <p>체성분 측정, 관절 가동범위(ROM), 통증 패턴과 생활 습관을 진단해 현재 몸 상태를 정확히 파악합니다.</p>
+          </article>
+          <article class="step-item">
+            <div class="step-num">02</div>
+            <h3>맞춤 통합 플랜 설계</h3>
+            <p>목표와 컨디션에 맞춰 웨이트와 필라테스 비중을 최적화한 개인별 커리큘럼을 구성합니다.</p>
+          </article>
+          <article class="step-item">
+            <div class="step-num">03</div>
+            <h3>1:1 밀착 세션 &amp; 기록</h3>
+            <p>수업마다 중량, 동작 정렬, 통증 반응을 기록하며 부상 없이 점진적으로 발전시킵니다.</p>
+          </article>
+          <article class="step-item">
+            <div class="step-num">04</div>
+            <h3>리포트 &amp; 데일리 케어</h3>
+            <p>주기적 재평가 리포트와 현실적인 식단·홈 스트레칭 피드백으로 센터 밖 일상까지 관리합니다.</p>
+          </article>
+        </div>
+
+        <!-- 5 Core Programs -->
+        <div class="program-block reveal">
+          <div class="section-header" style="margin-bottom: 32px;">
+            <div>
+              <div class="kicker">02 / Specialized Programs</div>
+              <h2 class="section-title">5대 핵심 맞춤 프로그램</h2>
+            </div>
+            <p class="section-desc">
+              목표에 따라 웨이트와 기구 필라테스를 최적의 비율로 조합합니다. 아래 항목을 선택해 세부 구성을 확인해 보세요.
+            </p>
+          </div>
+
+          <div class="program-tabs" id="programTabs" role="tablist" aria-label="프로그램 선택"></div>
+
+          <div class="program-layout" id="programPanel" role="tabpanel">
+            <div>
+              <div class="synergy-line" id="progSynergy"></div>
+              <h3 class="program-title" id="progTitle"></h3>
+              <p class="program-desc" id="progDesc"></p>
+              <ul class="editorial-list" id="progPoints"></ul>
+            </div>
+            <aside class="program-side">
+              <div class="side-label">Recommended For</div>
+              <ul class="target-list" id="progTargets"></ul>
+            </aside>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Space & Equipment (Lookbook) -->
     <section class="section alt" id="space">
       <div class="container">
-        <div class="reveal">
-          <div class="section-kicker">SPACE &amp; EQUIPMENT</div>
-          <h2 class="section-title">웨이트와 필라테스를 한 공간에서, 굿데이짐 운동 공간</h2>
-          <p class="section-lead">
-            컨디션이 좋은 날엔 근력 강화, 뻐근하거나 회복이 필요한 날엔 필라테스 기구 케어까지 한 공간에서 완벽하게 조합합니다.
+        <div class="section-header reveal">
+          <div>
+            <div class="kicker">03 / Space &amp; Equipment</div>
+            <h2 class="section-title">웨이트와 필라테스,<br />한 공간에서 완성하는 균형</h2>
+          </div>
+          <p class="section-desc">
+            큰 근육과 대사량은 웨이트로, 깊은 속근육과 관절 정렬은 기구 필라테스로 채웁니다. 별도 추가 요금 없이 당일 컨디션에 맞춰 두 공간을 자유롭게 병행합니다.
           </p>
         </div>
 
-        <div class="space-banner reveal">
-          <div>
-            <strong>왜 웨이트와 필라테스 장비가 모두 중요할까요?</strong>
-            <span>큰 근육과 대사량은 웨이트로, 깊은 속근육과 관절 정렬은 필라테스로 채워야 통증 없이 최고의 결과가 나옵니다.</span>
-          </div>
-          <span class="space-banner-pill">추가 비용 없이 통합 수업 진행</span>
+        <div class="space-gallery reveal">
+          <figure class="zone-figure">
+            <div class="zone-img-wrap" id="weightZoneVisual">
+              <img src="images/space-weight.jpg" alt="굿데이짐 웨이트 존" loading="lazy" />
+            </div>
+            <figcaption>
+              <div class="zone-meta">
+                <h3>프리미엄 웨이트 존</h3>
+                <span class="zone-index">ZONE 01</span>
+              </div>
+              <p class="zone-desc">
+                높은 층고와 우드 톤의 쾌적한 공간에 프리웨이트와 안전 궤적 머신을 완비했습니다. 체중 감량과 근성장, 기초체력 향상을 정확하게 지도합니다.
+              </p>
+              <div class="zone-specs">파워랙 · 스미스머신 · 핵스쿼트 · 케이블 멀티스테이션 · 덤벨 &amp; 케틀벨 풀세트</div>
+            </figcaption>
+          </figure>
+
+          <figure class="zone-figure">
+            <div class="zone-img-wrap" id="pilatesZoneVisual">
+              <img src="images/space-pilates.jpg" alt="굿데이짐 필라테스 기구 존" loading="lazy" />
+            </div>
+            <figcaption>
+              <div class="zone-meta">
+                <h3>전문 기구 필라테스 존</h3>
+                <span class="zone-index">ZONE 02</span>
+              </div>
+              <p class="zone-desc">
+                통증 완화, 재활, 체형 교정에 탁월한 필라테스 대기구를 갖추고 있습니다. 스프링 저항을 활용해 관절 부담 없이 깊은 심부 근육을 활성화합니다.
+              </p>
+              <div class="zone-specs">캐딜락 (Cadillac) · 리포머 (Reformer) · 래더 바렐 (Ladder Barrel) · 필라테스 소도구</div>
+            </figcaption>
+          </figure>
         </div>
 
-        <div class="space-grid reveal">
-          <article class="zone-card">
-            <div class="zone-media" id="weightZoneVisual">
-              <svg viewBox="0 0 360 150" width="100%" height="auto" role="img" aria-label="굿데이짐 웨이트 존">
-                <rect width="360" height="150" rx="12" fill="#EFEAE0" />
-                <rect x="28" y="22" width="132" height="104" rx="10" fill="#FAF8F4" stroke="#DDD4C3" />
-                <rect x="52" y="38" width="7" height="72" rx="3.5" fill="#2D5A43" />
-                <rect x="128" y="38" width="7" height="72" rx="3.5" fill="#2D5A43" />
-                <rect x="42" y="54" width="102" height="5" rx="2.5" fill="#1F2621" />
-                <rect x="37" y="44" width="8" height="25" rx="2" fill="#D97B43" />
-                <rect x="141" y="44" width="8" height="25" rx="2" fill="#D97B43" />
-                <g transform="translate(194, 38)">
-                  <rect x="0" y="12" width="60" height="6" rx="3" fill="#2D5A43" />
-                  <rect x="5" y="2" width="12" height="26" rx="3" fill="#2D5A43" />
-                  <rect x="43" y="2" width="12" height="26" rx="3" fill="#2D5A43" />
-                  <rect x="0" y="52" width="76" height="6" rx="3" fill="#526E5E" />
-                  <rect x="5" y="42" width="14" height="26" rx="3" fill="#526E5E" />
-                  <rect x="57" y="42" width="14" height="26" rx="3" fill="#526E5E" />
-                </g>
-                <text x="262" y="132" text-anchor="middle" fill="#6A766E" font-size="10.5" font-family="Noto Sans KR, sans-serif">images/space-weight.jpg 교체 가능</text>
-              </svg>
-            </div>
-            <div class="zone-body">
-              <div class="zone-kicker">ZONE 01 · WEIGHT TRAINING</div>
-              <h3>프리미엄 웨이트 존</h3>
-              <p>체중 감량과 근력·체력 향상을 위한 프리웨이트와 안전 궤적 머신을 완비했습니다. 초보자도 관절 무리 없이 정확한 자극을 배울 수 있습니다.</p>
-              <div class="tag-row">
-                <span class="tag">파워랙 · 스미스머신</span>
-                <span class="tag">케이블 멀티스테이션</span>
-                <span class="tag">덤벨 · 케틀벨 풀세트</span>
-                <span class="tag">유산소 · 컨디셔닝 존</span>
-              </div>
-            </div>
-          </article>
-
-          <article class="zone-card">
-            <div class="zone-media" id="pilatesZoneVisual">
-              <svg viewBox="0 0 360 150" width="100%" height="auto" role="img" aria-label="굿데이짐 필라테스 기구 존">
-                <rect width="360" height="150" rx="12" fill="#EDF3EF" />
-                <rect x="36" y="26" width="166" height="84" rx="8" fill="none" stroke="#2D5A43" stroke-width="3" />
-                <rect x="42" y="82" width="154" height="16" rx="5" fill="#C99B6B" />
-                <rect x="58" y="71" width="68" height="12" rx="4" fill="#2D5A43" />
-                <line x1="56" y1="26" x2="74" y2="62" stroke="#D97B43" stroke-width="2.2" stroke-dasharray="4 2" />
-                <line x1="184" y1="26" x2="164" y2="62" stroke="#D97B43" stroke-width="2.2" stroke-dasharray="4 2" />
-                <path d="M236 100 C236 62 302 62 302 100 Z" fill="#2D5A43" opacity="0.86" />
-                <rect x="228" y="100" width="82" height="10" rx="4" fill="#C99B6B" />
-                <text x="262" y="132" text-anchor="middle" fill="#5A6E61" font-size="10.5" font-family="Noto Sans KR, sans-serif">images/space-pilates.jpg 교체 가능</text>
-              </svg>
-            </div>
-            <div class="zone-body">
-              <div class="zone-kicker">ZONE 02 · PILATES APPARATUS</div>
-              <h3>전문 기구 필라테스 존</h3>
-              <p>통증 완화, 재활, 체형 교정에 탁월한 필라테스 대기구를 갖추고 있습니다. 스프링 저항으로 약해진 심부 근육을 안전하게 활성화합니다.</p>
-              <div class="tag-row">
-                <span class="tag">캐딜락 (Cadillac)</span>
-                <span class="tag">리포머 (Reformer)</span>
-                <span class="tag">래더 바렐 (Ladder Barrel)</span>
-                <span class="tag">필라테스 소도구</span>
-              </div>
-            </div>
-          </article>
-        </div>
-
-        <div class="amenity-grid reveal">
-          <div class="amenity-card">
-            <strong>체형 · 인바디 분석실</strong>
-            <span>프라이빗 상담 공간에서 체성분 측정과 체형 촬영·평가를 진행합니다.</span>
+        <div class="amenity-strip reveal">
+          <div class="amenity-item">
+            <strong>체형 · 인바디 분석</strong>
+            <span>프라이빗 상담 공간에서 체성분 측정과 체형 평가를 정밀하게 진행합니다.</span>
           </div>
-          <div class="amenity-card">
+          <div class="amenity-item">
             <strong>1인 개별 샤워실 · 파우더룸</strong>
-            <span>출근 전·퇴근 후에도 쾌적하게 이용할 수 있는 깔끔한 어메니티를 제공합니다.</span>
+            <span>출근 전이나 퇴근 후에도 쾌적하게 이용할 수 있는 깔끔한 편의 공간을 갖추었습니다.</span>
           </div>
-          <div class="amenity-card">
+          <div class="amenity-item">
             <strong>100% 프라이빗 예약제</strong>
             <span>기구 대기나 주변 시선 부담 없이 온전히 나만의 호흡으로 운동에 집중할 수 있습니다.</span>
           </div>
@@ -292,159 +229,164 @@
       </div>
     </section>
 
-    <!-- 4. Trainers -->
-    <section class="section white" id="trainers">
+    <!-- 4. Director / Trainer -->
+    <section class="section" id="trainers">
       <div class="container">
-        <div class="reveal">
-          <div class="section-kicker">TRAINERS</div>
-          <h2 class="section-title">검증된 전문성과 따뜻한 소통, 굿데이짐 트레이너</h2>
-          <p class="section-lead">
-            웨이트와 필라테스, 재활·교정운동 전문 자격을 갖춘 전담 코치가 회원님의 좋은 하루를 끝까지 함께합니다.
+        <div class="section-header reveal">
+          <div>
+            <div class="kicker">04 / Director</div>
+            <h2 class="section-title">검증된 전문성과 따뜻한 소통</h2>
+          </div>
+          <p class="section-desc">
+            병원 스포츠재활센터와 현장 트레이닝 경험을 겸비한 전담 코치가 회원님의 좋은 하루를 끝까지 함께합니다.
           </p>
         </div>
 
-        <div class="trainer-grid reveal" id="trainerGrid"></div>
+        <div class="reveal" id="trainerGrid"></div>
       </div>
     </section>
 
     <!-- 5. Pricing & FAQ -->
     <section class="section alt" id="pricing">
       <div class="container">
-        <div class="reveal">
-          <div class="section-kicker">PRICING &amp; FAQ</div>
-          <h2 class="section-title">투명한 1:1 PT 이용권 안내</h2>
-          <p class="section-lead">
-            모든 세션은 50분 1:1 전담 수업이며, 4단계 체계적 관리와 인바디·체형 평가가 포함되어 있습니다.
+        <div class="section-header reveal">
+          <div>
+            <div class="kicker">05 / Pricing &amp; FAQ</div>
+            <h2 class="section-title">투명한 1:1 통합 PT 안내</h2>
+          </div>
+          <p class="section-desc">
+            모든 세션은 50분 1:1 전담 수업이며, 4단계 체계적 관리와 체형·체성분 평가가 포함되어 있습니다.
           </p>
         </div>
 
-        <div class="pricing-grid reveal" id="pricingGrid"></div>
+        <div class="pricing-columns reveal" id="pricingGrid"></div>
 
-        <div class="price-callout reveal">
-          💡 <strong>투명한 정찰제 안내:</strong> 모든 이용권 금액은 <strong>부가세(VAT) 포함</strong> 기준이며, 별도의 필라테스 추가 요금 없이 당일 컨디션과 목표에 따라 웨이트와 필라테스 기구를 자유롭게 병행합니다.
-        </div>
+        <p class="pricing-footnote reveal">
+          * 모든 이용권 금액은 부가세(VAT) 포함 정찰제이며, 별도의 필라테스 추가 요금 없이 웨이트와 필라테스 기구를 자유롭게 병행합니다.
+        </p>
 
-        <div class="faq-card reveal">
-          <strong style="display: block; font-size: 16px; margin-bottom: 8px;">자주 묻는 질문 (FAQ)</strong>
-          <div class="faq-item open">
-            <button class="faq-q" type="button">웨이트와 필라테스 중 하나만 선택해야 하나요? <span>−</span></button>
-            <div class="faq-a">아니요! 첫 체형 평가 후 목표에 맞게 두 가지를 병행하실 수도 있고, 원하시는 한 가지 종목 중심으로 집중 진행하실 수도 있습니다.</div>
-          </div>
-          <div class="faq-item">
-            <button class="faq-q" type="button">운동을 처음 해보거나 통증이 있어도 괜찮을까요? <span>+</span></button>
-            <div class="faq-a">네, 굿데이짐 회원의 대다수가 PT 입문자이거나 목·허리·어깨 통증 개선을 위해 시작하셨습니다. 관절 가동범위 평가 후 부담 없는 동작부터 안전하게 진행합니다.</div>
-          </div>
-          <div class="faq-item">
-            <button class="faq-q" type="button">방문 시 준비물과 예약 변경 규정이 궁금해요. <span>+</span></button>
-            <div class="faq-a">편한 개인 운동복과 실내 운동화(필라테스 진행 시 논슬립 토삭스)만 챙겨 오시면 됩니다. 일정 변경은 수업 24시간 전까지 자유롭게 가능합니다.</div>
+        <div class="reveal">
+          <h3 class="faq-header">자주 묻는 질문</h3>
+          <div class="faq-list">
+            <div class="faq-item open">
+              <button class="faq-q" type="button">웨이트와 필라테스 중 하나만 선택해야 하나요? <span>−</span></button>
+              <div class="faq-a">아니요. 첫 체형 평가 후 목표에 맞게 두 가지를 병행하실 수도 있고, 원하시는 한 가지 종목 중심으로 집중 진행하실 수도 있습니다.</div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-q" type="button">운동을 처음 해보거나 통증이 있어도 괜찮을까요? <span>+</span></button>
+              <div class="faq-a">네, 굿데이짐 회원의 대다수가 PT 입문자이거나 목·허리·어깨 통증 개선 및 재활을 위해 시작하셨습니다. 관절 가동범위 평가 후 부담 없는 동작부터 안전하게 진행합니다.</div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-q" type="button">방문 시 준비물과 예약 변경 규정이 궁금해요. <span>+</span></button>
+              <div class="faq-a">편한 개인 운동복과 실내 운동화(필라테스 진행 시 논슬립 토삭스)만 챙겨 오시면 됩니다. 일정 변경은 수업 24시간 전까지 자유롭게 가능합니다.</div>
+            </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- 6. Operating Hours, Location & Trial Booking -->
-    <section class="section white" id="location">
+    <!-- 6. Hours, Location & Booking -->
+    <section class="section" id="location" style="border-bottom: none;">
       <div class="container">
-        <div class="reveal">
-          <div class="section-kicker">HOURS &amp; LOCATION</div>
-          <h2 class="section-title">운영 시간 및 오시는 길</h2>
-          <p class="section-lead" id="locationShortGuide"></p>
+        <div class="section-header reveal">
+          <div>
+            <div class="kicker">06 / Visit &amp; Reserve</div>
+            <h2 class="section-title">운영 시간 및 오시는 길</h2>
+          </div>
+          <p class="section-desc" id="locationShortGuide"></p>
         </div>
 
-        <div class="info-grid">
+        <div class="contact-layout">
           <div class="reveal">
-            <!-- Operating Hours Card -->
-            <div class="hours-card">
-              <div class="hours-head">
-                <h3>운영 시간 안내</h3>
-                <span class="status-pill" id="cardStatusPill">
-                  <span class="status-dot"></span>
-                  <span id="cardStatusText">확인 중</span>
-                </span>
+            <dl class="info-table">
+              <div class="info-row">
+                <dt>운영 시간</dt>
+                <dd>
+                  <div id="hoursSummary"></div>
+                  <span class="status-inline" id="cardStatusPill" style="margin-top: 6px;">
+                    <span class="status-dot"></span>
+                    <span id="cardStatusText">확인 중</span>
+                  </span>
+                  <span class="info-sub" id="hoursNotice"></span>
+                </dd>
               </div>
-              <table class="hours-table" aria-label="굿데이짐 운영 시간표">
-                <tbody id="hoursTableBody"></tbody>
-              </table>
-              <p class="hours-note" id="hoursNotice"></p>
-            </div>
+              <div class="info-row">
+                <dt>주소</dt>
+                <dd>
+                  <span id="locAddress"></span>
+                  <span class="info-sub" id="locTransit"></span>
+                </dd>
+              </div>
+              <div class="info-row">
+                <dt>주차 안내</dt>
+                <dd id="locParking"></dd>
+              </div>
+              <div class="info-row">
+                <dt>문의 전화</dt>
+                <dd><a id="locPhone" href="tel:01028863829" style="text-decoration: none; font-weight: 500;">010-2886-3829</a></dd>
+              </div>
+            </dl>
 
-            <!-- Location Card -->
-            <div class="location-card">
-              <div class="map-box">
-                <svg viewBox="0 0 420 175" width="100%" height="auto" role="img" aria-label="굿데이짐 약도">
-                  <rect width="420" height="175" fill="#F6F3EC" />
-                  <path d="M0 95 L420 95" stroke="#FFFFFF" stroke-width="20" />
-                  <path d="M162 0 L162 175" stroke="#FFFFFF" stroke-width="15" />
-                  <path d="M0 95 L420 95" stroke="#E5DEC9" stroke-width="1.5" stroke-dasharray="6 5" />
-                  <rect x="44" y="70" width="96" height="24" rx="12" fill="#2D5A43" />
-                  <text x="92" y="86" text-anchor="middle" fill="#FFFFFF" font-size="10.5" font-weight="600" font-family="Noto Sans KR, sans-serif">미사강변서로 25</text>
-                  <path d="M140 82 L162 82 L162 56 L220 56" fill="none" stroke="#D97B43" stroke-width="3.2" stroke-dasharray="5 4" />
-                  <circle cx="232" cy="56" r="15" fill="#D97B43" opacity="0.2" />
-                  <circle cx="232" cy="56" r="7.5" fill="#D97B43" />
-                  <rect x="248" y="38" width="152" height="36" rx="9" fill="#18201A" />
-                  <text x="324" y="54" text-anchor="middle" fill="#FFFFFF" font-size="11" font-weight="700" font-family="Noto Sans KR, sans-serif">굿데이짐 (미사테스타타워)</text>
-                  <text x="324" y="68" text-anchor="middle" fill="#FCE2BE" font-size="9.5" font-weight="600" font-family="Noto Sans KR, sans-serif">1층 R118 · R119호</text>
-                  <text x="210" y="156" text-anchor="middle" fill="#6E7A72" font-size="10.5" font-family="Noto Sans KR, sans-serif">아래 버튼으로 네이버 지도 · 카카오맵 길찾기가 바로 열립니다</text>
-                </svg>
-              </div>
-              <div class="loc-list" id="locationDetails"></div>
-              <div class="map-actions">
-                <a class="map-btn" id="btnNaverMap" href="#" target="_blank" rel="noopener noreferrer">네이버 지도 길찾기 ↗</a>
-                <a class="map-btn" id="btnKakaoMap" href="#" target="_blank" rel="noopener noreferrer">카카오맵 길찾기 ↗</a>
-                <button class="map-btn" id="btnCopyAddress" type="button">주소 복사</button>
-              </div>
+            <div class="map-links">
+              <a class="text-link" id="btnNaverMap" href="#" target="_blank" rel="noopener noreferrer">네이버 지도 보기 ↗</a>
+              <a class="text-link" id="btnKakaoMap" href="#" target="_blank" rel="noopener noreferrer">카카오맵 보기 ↗</a>
+              <button class="text-link" id="btnCopyAddress" type="button">주소 복사</button>
             </div>
           </div>
 
-          <!-- Trial & Consultation Form -->
-          <div class="booking-card reveal" id="booking">
-            <div class="section-kicker" style="margin-bottom: 4px;">TRIAL &amp; CONSULTATION</div>
-            <h3 style="margin: 0 0 6px; font-size: 21px;">1회 체험 PT · 무료 상담 신청</h3>
-            <p style="margin: 0 0 18px; font-size: 13.5px; color: var(--ink-body);">
-              무리한 등록 권유 없이 내 몸 상태부터 정확하게 점검해 드립니다. 남겨주시면 빠르게 연락드립니다.
-            </p>
+          <div class="booking-area reveal" id="booking">
+            <h3 class="booking-title">상담 · 체험 PT 신청</h3>
+            <p class="booking-sub">무리한 등록 권유 없이 내 몸 상태부터 정확하게 점검해 드립니다.</p>
+
             <form id="bookingForm">
-              <div class="form-field">
-                <label for="fName">성함 *</label>
-                <input class="form-input" id="fName" name="name" type="text" placeholder="예: 홍길동" required />
+              <div class="field-row-2">
+                <div class="field-group">
+                  <label for="fName">성함 *</label>
+                  <input class="field-line" id="fName" name="name" type="text" placeholder="홍길동" required />
+                </div>
+                <div class="field-group">
+                  <label for="fPhone">연락처 *</label>
+                  <input class="field-line" id="fPhone" name="phone" type="tel" placeholder="010-0000-0000" required />
+                </div>
               </div>
-              <div class="form-field">
-                <label for="fPhone">연락처 *</label>
-                <input class="form-input" id="fPhone" name="phone" type="tel" placeholder="010-0000-0000" required />
+
+              <div class="field-row-2">
+                <div class="field-group">
+                  <label for="fProgram">관심 프로그램</label>
+                  <select class="field-line" id="fProgram" name="program">
+                    <option value="체중 감량 (다이어트)">체중 감량 (다이어트)</option>
+                    <option value="근성장 (근력·근비대)">근성장 (근력·근비대)</option>
+                    <option value="통증 완화">통증 완화</option>
+                    <option value="재활 트레이닝">재활 트레이닝</option>
+                    <option value="체형 교정">체형 교정</option>
+                    <option value="먼저 방문 상담만 받고 싶어요">방문 상담 먼저 희망</option>
+                  </select>
+                </div>
+                <div class="field-group">
+                  <label for="fTime">희망 방문 시간대</label>
+                  <select class="field-line" id="fTime" name="preferredTime">
+                    <option value="오전 (09:00 – 12:00)">오전 (09:00 – 12:00)</option>
+                    <option value="오후 (12:00 – 18:00)">오후 (12:00 – 18:00)</option>
+                    <option value="저녁 (18:00 – 23:00)">저녁 (18:00 – 23:00)</option>
+                    <option value="주말 상담 희망">주말 상담 희망</option>
+                  </select>
+                </div>
               </div>
-              <div class="form-field">
-                <label for="fProgram">관심 프로그램</label>
-                <select class="form-select" id="fProgram" name="program">
-                  <option value="체중 감량 (다이어트)">체중 감량 (다이어트)</option>
-                  <option value="근성장 (근력·근비대)">근성장 (근력·근비대)</option>
-                  <option value="통증 완화">통증 완화</option>
-                  <option value="재활 트레이닝">재활 트레이닝</option>
-                  <option value="체형 교정">체형 교정</option>
-                  <option value="먼저 방문 상담만 받고 싶어요">먼저 방문 상담만 받고 싶어요</option>
-                </select>
+
+              <div class="field-group">
+                <label for="fMemo">고민 또는 문의사항 (선택)</label>
+                <input class="field-line" id="fMemo" name="memo" type="text" placeholder="예: 허리 통증이 있고 필라테스도 함께 해보고 싶어요" />
               </div>
-              <div class="form-field">
-                <label for="fTime">희망 방문 시간대</label>
-                <select class="form-select" id="fTime" name="preferredTime">
-                  <option value="오전 (09:00 – 12:00)">오전 (09:00 – 12:00)</option>
-                  <option value="오후 (12:00 – 18:00)">오후 (12:00 – 18:00)</option>
-                  <option value="저녁 (18:00 – 23:00)">저녁 (18:00 – 23:00)</option>
-                  <option value="주말 상담 희망">주말 상담 희망</option>
-                </select>
-              </div>
-              <div class="form-field">
-                <label for="fMemo">간단한 고민 또는 문의사항 (선택)</label>
-                <textarea class="form-textarea" id="fMemo" name="memo" rows="2" placeholder="예: 허리 통증이 있고 필라테스도 함께 해보고 싶어요"></textarea>
-              </div>
-              <button class="btn btn-primary" type="submit" style="width: 100%;" id="submitBtn">
+
+              <button class="btn btn-primary" type="submit" style="width: 100%; margin-top: 8px;" id="submitBtn">
                 무료 상담 · 체험 PT 신청하기
               </button>
               <div class="form-feedback" id="formFeedback" role="status" aria-live="polite"></div>
             </form>
 
-            <div class="quick-channels">
-              <a class="channel-btn channel-kakao" id="btnKakaoChannel" href="#" target="_blank" rel="noopener noreferrer">카카오톡 빠른 상담</a>
-              <a class="channel-btn channel-naver" id="btnNaverBooking" href="#" target="_blank" rel="noopener noreferrer">네이버 바로 예약</a>
+            <div class="direct-links">
+              <a class="text-link" id="btnNaverBooking" href="#" target="_blank" rel="noopener noreferrer">네이버 예약 바로가기 ↗</a>
+              <a class="text-link" id="btnKakaoChannel" href="#" target="_blank" rel="noopener noreferrer">카카오톡 상담 ↗</a>
             </div>
           </div>
         </div>
@@ -455,16 +397,18 @@
   <!-- Footer -->
   <footer class="site-footer">
     <div class="container">
-      <div class="footer-slogan">“좋은 하루가 모여, 좋은 인생을 만든다”</div>
+      <div class="footer-top">
+        <div class="footer-slogan">“좋은 하루가 모여, 좋은 인생을 만든다”</div>
+        <div class="footer-mark">GOOD DAY GYM</div>
+      </div>
       <div id="footerInfo"></div>
     </div>
   </footer>
 
-  <!-- Mobile Sticky Bottom CTA Bar -->
+  <!-- Mobile Sticky Bar -->
   <div class="mobile-sticky-bar" aria-label="빠른 예약 메뉴">
-    <a class="btn btn-outline" id="stickyCall" href="tel:01028863829" style="padding: 11px 8px; font-size: 13px;">전화 문의</a>
-    <a class="btn" id="stickyKakao" href="#" target="_blank" rel="noopener noreferrer" style="background: #fee500; color: #191919; padding: 11px 8px; font-size: 13px;">카톡 상담</a>
-    <a class="btn btn-primary" href="#booking" style="padding: 11px 10px; font-size: 13.5px; box-shadow: none;">체험 PT 신청</a>
+    <a class="btn btn-ghost" id="stickyCall" href="tel:01028863829" style="padding: 11px 10px; font-size: 13px;">전화 문의</a>
+    <a class="btn btn-primary" id="stickyNaver" href="#booking" style="padding: 11px 10px; font-size: 13px;">상담 · 체험 예약</a>
   </div>
 
   <script src="site-config.js"></script>
