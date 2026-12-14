@@ -82,8 +82,8 @@
     if (summaryEl) {
       summaryEl.innerHTML = cfg.hours.schedule
         .map((row) => {
-          const timeText = row.open && row.close ? `${row.open} — ${row.close}` : "정기 휴무";
-          return `<div><strong>${timeText}</strong>${row.note ? ` <span style="color:#7c827c;font-size:13px;">(${row.note})</span>` : ""}</div>`;
+          const timeText = row.open && row.close ? `${row.open} — ${row.close}` : row.note || "정기 휴무";
+          return `<div style="display:flex;justify-content:space-between;gap:16px;max-width:300px;"><span style="color:#524a44;">${row.label}</span><strong>${timeText}</strong></div>`;
         })
         .join("");
     }

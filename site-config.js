@@ -50,11 +50,25 @@ window.GOODDAY_CONFIG = {
   hours: {
     schedule: [
       {
-        label: "운영 시간",
-        days: [0, 1, 2, 3, 4, 5, 6],
+        label: "평일 (월 ~ 금)",
+        days: [1, 2, 3, 4, 5],
         open: "09:00",
         close: "23:00",
-        note: "오전 9시 ~ 오후 11시",
+        note: "",
+      },
+      {
+        label: "토요일",
+        days: [6],
+        open: "10:00",
+        close: "13:00",
+        note: "",
+      },
+      {
+        label: "일요일",
+        days: [0],
+        open: null,
+        close: null,
+        note: "정기 휴무",
       },
     ],
     notice: "1:1 전담 수업으로 운영됩니다. 방문 상담 및 체험 문의는 사전 예약 후 방문해 주시면 대기 없이 정밀 상담을 도와드립니다.",
