@@ -40,6 +40,8 @@ body {
   color: var(--ink);
   font-family: "Pretendard", "Noto Sans KR", -apple-system, BlinkMacSystemFont, sans-serif;
   line-height: 1.6;
+  word-break: keep-all;
+  overflow-wrap: break-word;
   -webkit-font-smoothing: antialiased;
 }
 
@@ -82,6 +84,8 @@ a {
   align-items: center;
   gap: 10px;
   text-decoration: none;
+  flex-shrink: 0;
+  white-space: nowrap;
 }
 
 .logo-mark {
@@ -116,14 +120,16 @@ a {
 .desktop-nav {
   display: flex;
   align-items: center;
-  gap: 24px;
+  gap: 20px;
   font-size: 14px;
   font-weight: 500;
   color: var(--ink-body);
+  flex-shrink: 0;
 }
 
 .desktop-nav a {
   text-decoration: none;
+  white-space: nowrap;
   transition: color 0.15s;
 }
 
@@ -135,6 +141,8 @@ a {
   display: flex;
   align-items: center;
   gap: 10px;
+  flex-shrink: 0;
+  white-space: nowrap;
 }
 
 .status-pill {
@@ -147,6 +155,8 @@ a {
   border-radius: 999px;
   background: var(--sage-soft);
   color: var(--sage-dark);
+  white-space: nowrap;
+  flex-shrink: 0;
 }
 
 .status-pill.closed {
@@ -187,6 +197,8 @@ a {
   padding: 9px 16px;
   font-size: 13px;
   border-radius: 999px;
+  white-space: nowrap;
+  flex-shrink: 0;
 }
 
 .btn-primary {
@@ -1235,7 +1247,22 @@ a {
 }
 
 /* Responsive */
+@media (max-width: 1080px) {
+  .header-actions .status-pill {
+    display: none;
+  }
+}
+
 @media (max-width: 980px) {
+  .desktop-nav,
+  .header-actions .btn-sm {
+    display: none;
+  }
+
+  .mobile-menu-btn {
+    display: inline-flex;
+  }
+
   .hero-grid,
   .program-panel,
   .space-grid,
