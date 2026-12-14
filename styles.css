@@ -3,16 +3,16 @@
    Zero boxy SaaS clutter · Hairline grids · Serif + Sans
    ========================================================= */
 :root {
-  --bg: #f6f3ed;
-  --bg-alt: #eeeadf;
-  --surface: #fbf9f5;
-  --ink: #161816;
-  --ink-body: #474d48;
-  --ink-muted: #7c827c;
-  --accent: #223f31;
-  --accent-hover: #182f24;
-  --line: rgba(22, 24, 22, 0.14);
-  --line-strong: rgba(22, 24, 22, 0.34);
+  --bg: #f8f6f2;
+  --bg-alt: #efece5;
+  --surface: #fcfaf7;
+  --ink: #1b1715;
+  --ink-body: #524a44;
+  --ink-muted: #847a72;
+  --accent: #3c2d25;
+  --accent-hover: #291e18;
+  --line: rgba(27, 23, 21, 0.13);
+  --line-strong: rgba(27, 23, 21, 0.34);
   --radius: 3px;
   --container: 1160px;
 }
@@ -69,7 +69,7 @@ a {
   position: sticky;
   top: 0;
   z-index: 50;
-  background: rgba(246, 243, 237, 0.9);
+  background: rgba(248, 246, 242, 0.92);
   backdrop-filter: blur(14px);
   border-bottom: 1px solid var(--line);
 }
@@ -766,7 +766,7 @@ a {
 
 .price-col.featured {
   background: var(--accent);
-  color: #f6f3ed;
+  color: #f8f6f2;
   border-right-color: var(--accent);
 }
 
@@ -778,7 +778,7 @@ a {
 }
 
 .price-col.featured .price-tag {
-  color: #c7d9ce;
+  color: #d4c5ba;
 }
 
 .price-col h3 {
@@ -804,7 +804,7 @@ a {
 }
 
 .price-col.featured .price-unit {
-  color: #c7d9ce;
+  color: #d4c5ba;
 }
 
 .price-desc {
@@ -815,7 +815,7 @@ a {
 }
 
 .price-col.featured .price-desc {
-  color: #e2ece6;
+  color: #ece2db;
 }
 
 .pricing-footnote {
@@ -987,7 +987,7 @@ a {
   margin-top: 16px;
   padding: 14px 16px;
   border-left: 2px solid var(--accent);
-  background: rgba(34, 63, 49, 0.06);
+  background: rgba(60, 45, 37, 0.06);
   color: var(--ink);
   font-size: 13.5px;
   line-height: 1.65;
@@ -1008,8 +1008,8 @@ a {
 
 /* ---------------- Footer ---------------- */
 .site-footer {
-  background: #141715;
-  color: #aeb5af;
+  background: #181412;
+  color: #b7aca4;
   padding: 64px 0 72px;
   font-size: 13px;
   line-height: 1.85;
@@ -1030,18 +1030,18 @@ a {
   font-family: "Noto Serif KR", Georgia, serif;
   font-size: clamp(18px, 2.2vw, 24px);
   font-weight: 400;
-  color: #f6f3ed;
+  color: #f8f6f2;
 }
 
 .footer-mark {
   font-family: "Cormorant Garamond", Georgia, serif;
   font-size: 15px;
   letter-spacing: 0.18em;
-  color: #96a198;
+  color: #a4968c;
 }
 
 .site-footer strong {
-  color: #f6f3ed;
+  color: #f8f6f2;
   font-weight: 500;
 }
 
@@ -1053,7 +1053,7 @@ a {
   right: 0;
   bottom: 0;
   z-index: 60;
-  background: rgba(246, 243, 237, 0.96);
+  background: rgba(248, 246, 242, 0.96);
   backdrop-filter: blur(12px);
   border-top: 1px solid var(--line);
   padding: 10px 16px calc(10px + env(safe-area-inset-bottom));
