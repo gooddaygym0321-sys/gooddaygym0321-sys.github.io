@@ -228,9 +228,26 @@
     };
     setHref("btnNaverMap", cfg.links.naverMap);
     setHref("btnKakaoMap", cfg.links.kakaoMap);
-    setHref("btnKakaoChannel", cfg.links.kakaoChannel);
     setHref("btnNaverBooking", cfg.links.naverBooking);
     setHref("stickyCall", cfg.brand.phoneHref);
+
+    const quickPhone = document.getElementById("btnQuickPhone");
+    if (quickPhone) {
+      quickPhone.href = cfg.brand.phoneHref;
+      quickPhone.textContent = `전화 문의 (${cfg.brand.phone})`;
+    }
+
+    const naverTalk = document.getElementById("btnNaverTalk");
+    if (naverTalk && cfg.links.naverTalk) {
+      naverTalk.href = cfg.links.naverTalk;
+      naverTalk.style.display = "inline-flex";
+    }
+
+    if (cfg.links.consultForm) {
+      document.querySelectorAll("[data-consult-link]").forEach((el) => {
+        el.href = cfg.links.consultForm;
+      });
+    }
 
     const copyBtn = document.getElementById("btnCopyAddress");
     if (copyBtn) {
@@ -273,55 +290,7 @@
     });
   }
 
-  // 8. Consultation Form
-  function initForm() {
-    const form = document.getElementById("bookingForm");
-    const feedback = document.getElementById("formFeedback");
-    const submitBtn = document.getElementById("submitBtn");
-    if (!form || !feedback) return;
-
-    form.addEventListener("submit", async (e) => {
-      e.preventDefault();
-      const data = Object.fromEntries(new FormData(form).entries());
-      const summary = `[굿데이짐 체험·상담 신청]\n성함: ${data.name}\n연락처: ${data.phone}\n프로그램: ${data.program}\n희망시간: ${data.preferredTime}\n문의: ${data.memo || "없음"}`;
-
-      if (cfg.links.formEndpoint) {
-        submitBtn.disabled = true;
-        submitBtn.textContent = "신청 전송 중...";
-        try {
-          const res = await fetch(cfg.links.formEndpoint, {
-            method: "POST",
-            headers: { "Content-Type": "application/json", Accept: "application/json" },
-            body: JSON.stringify(data),
-          });
-          if (res.ok) {
-            feedback.innerHTML = "<strong>신청이 정상적으로 접수되었습니다.</strong><br />영업시간 기준 빠르게 연락드리겠습니다.";
-            form.reset();
-          } else {
-            throw new Error("Submit failed");
-          }
-        } catch {
-          feedback.innerHTML = "전송 중 일시적인 오류가 발생했습니다. 아래 네이버 예약 또는 전화로 바로 문의해 주세요.";
-        } finally {
-          submitBtn.disabled = false;
-          submitBtn.textContent = "무료 상담 · 체험 PT 신청하기";
-          feedback.classList.add("show");
-        }
-      } else {
-        try {
-          await navigator.clipboard.writeText(summary);
-          feedback.innerHTML =
-            "<strong>신청 내용이 클립보드에 복사되었습니다.</strong><br />아래 <strong>네이버 예약</strong> 또는 <strong>카카오톡 상담</strong>에 바로 붙여넣어 문의해 주세요.";
-        } catch {
-          feedback.innerHTML =
-            "<strong>신청 내용이 확인되었습니다.</strong><br />아래 네이버 예약 또는 전화(010-2886-3829)로 빠르게 예약하실 수 있습니다.";
-        }
-        feedback.classList.add("show");
-      }
-    });
-  }
-
-  // 9. Reveal
+  // 8. Reveal
   function initReveal() {
     const els = document.querySelectorAll(".reveal");
     if (!("IntersectionObserver" in window)) {
@@ -349,6 +318,5 @@
   renderPricing();
   renderLocationAndLinks();
   initFaq();
-  initForm();
   initReveal();
 })();

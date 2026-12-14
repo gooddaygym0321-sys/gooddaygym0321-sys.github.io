@@ -26,16 +26,14 @@ window.GOODDAY_CONFIG = {
     pilatesZone: "images/space-pilates.jpg",
   },
 
-  // 외부 예약 및 지도 링크 (카카오톡 채널·네이버 예약 URL은 실제 링크로 교체해 주세요)
+  // 외부 예약 및 지도 링크
   links: {
-    kakaoChannel: "https://pf.kakao.com/",
+    consultForm: "https://gooddaygym-supabase.gooddaygym0321.workers.dev/consult",
     naverBooking: "https://map.naver.com/p/search/%EA%B5%BF%EB%8D%B0%EC%9D%B4%EC%A7%90/place/1282965769?placePath=%2Fticket%3Fbk_query%3D%EA%B5%BF%EB%8D%B0%EC%9D%B4%EC%A7%90%26entry%3Dpll%26fromNxList%3Dtrue%26from%3Dmap%26fromPanelNum%3D2%26locale%3Dko%26svcName%3Dmap_pcv5%26searchText%3D%EA%B5%BF%EB%8D%B0%EC%9D%B4%EC%A7%90&searchType=place&c=15.00,0,0,0,dh",
+    naverTalk: "", // 네이버 톡톡 URL 입력 시 자동으로 버튼이 표시됩니다 (예: "https://talk.naver.com/...")
     naverMap: "https://map.naver.com/p/entry/place/1282965769",
     kakaoMap: "https://map.kakao.com/link/search/%EA%B2%BD%EA%B8%B0%EB%8F%84%20%ED%95%98%EB%82%A8%EC%8B%9C%20%EB%AF%B8%EC%82%AC%EA%B0%95%EB%B3%80%EC%84%9C%EB%A1%9C%2025%20%EB%AF%B8%EC%82%AC%ED%85%8C%EC%8A%A4%ED%83%80%ED%83%80%EC%9B%8C",
     instagram: "https://instagram.com/",
-    // 무료 폼 수신 서비스(Formspree 또는 Web3Forms) 엔드포인트 URL
-    // 예: "https://formspree.io/f/xxxxxxx" (비워두면 신청 내용 복사 + 카카오 안내 모드로 동작)
-    formEndpoint: "",
   },
 
   // 위치 및 주차 정보
